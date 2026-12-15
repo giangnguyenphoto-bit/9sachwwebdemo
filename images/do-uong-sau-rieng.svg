@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#F7FEE7"/>
+  <circle cx="300" cy="235" r="165" fill="#D9F99D" opacity="0.45"/>
+  <!-- Cup -->
+  <path d="M230 165 L370 165 L348 355 C346 365 254 365 252 355 Z" fill="#FEF9C3" stroke="#1E4D12" stroke-width="4"/>
+  <!-- Milk tea gradient layers -->
+  <path d="M242 230 L358 230 L345 348 C343 355 257 355 255 348 Z" fill="#FACC15"/>
+  <!-- Durian foam -->
+  <ellipse cx="300" cy="165" rx="72" ry="18" fill="#FEF08A" stroke="#CA8A04" stroke-width="3"/>
+  <!-- Straw -->
+  <rect x="315" y="95" width="14" height="150" rx="7" transform="rotate(12 315 95)" fill="#DC2626"/>
+  <!-- Ice cubes -->
+  <rect x="262" y="248" width="28" height="28" rx="6" fill="#FFFFFF" opacity="0.65"/>
+  <rect x="308" y="268" width="26" height="26" rx="6" fill="#FFFFFF" opacity="0.65"/>
+  <text x="300" y="72" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1E4D12">ĐỒ UỐNG KEM SẦU RIÊNG [DEMO]</text>
+</svg>

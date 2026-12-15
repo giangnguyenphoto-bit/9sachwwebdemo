@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <rect width="600" height="450" fill="#FFFBEB"/>
+  <circle cx="300" cy="235" r="160" fill="#FEF08A" opacity="0.5"/>
+  <ellipse cx="300" cy="328" rx="185" ry="38" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="3"/>
+  <!-- Mochi / Pia balls -->
+  <circle cx="220" cy="265" r="56" fill="#FEF9C3" stroke="#D97706" stroke-width="3"/>
+  <circle cx="220" cy="265" r="32" fill="#FACC15"/>
+  <circle cx="325" cy="240" r="62" fill="#FDE68A" stroke="#B45309" stroke-width="3"/>
+  <path d="M285 225 Q325 202 365 225" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="385" cy="278" r="52" fill="#FEF08A" stroke="#CA8A04" stroke-width="3"/>
+  <circle cx="385" cy="278" r="28" fill="#F59E0B"/>
+  <path d="M318 175 C330 148 358 150 360 172 C344 182 328 182 318 175Z" fill="#1E4D12"/>
+  <text x="300" y="72" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="700" fill="#1E4D12">MOCHI &amp; BÁNH PÍA SẦU RIÊNG [DEMO]</text>
+</svg>

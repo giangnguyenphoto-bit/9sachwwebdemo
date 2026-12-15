@@ -1,0 +1,16 @@
+.controls,.kpi,.split18{display:grid;gap:13px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.controls{background:white;padding:15px;border-radius:16px;border:1px solid var(--line)}
+.controls label{font-size:13px;color:var(--muted);font-weight:bold}
+.controls input,.controls select{display:block;width:100%;min-width:0;font-size:15px;color:var(--ink);margin-top:5px;font-weight:400}
+.kpi{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpi>div,.block18{background:white;border:1px solid var(--line);padding:18px;border-radius:17px;min-width:0}
+.kpi>div:first-child{background:#074735;color:white}.kpi b{display:block;font-size:clamp(19px,1.65vw,28px);letter-spacing:-.6px;margin:6px 0;overflow-wrap:anywhere}.kpi small{color:inherit;opacity:.84}
+.split18{grid-template-columns:1.45fr 1fr}
+.block18{margin-top:16px}.block18 h2{font-size:19px;margin:0 0 14px}.block18 p,.bar18{font-size:14px;color:var(--muted)}
+.bar18,.pair18{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0}.pair18{border-bottom:1px solid var(--line);overflow-wrap:anywhere}.pair18:last-child{border:none}.pair18 span{flex:1}.pair18 small{display:block;color:var(--muted)}.pair18 img{width:48px;height:48px;border-radius:12px;object-fit:cover}.pair18 button,.bar18 button{white-space:nowrap;font-size:13px;min-height:36px;padding:7px 10px}
+.range18{background:#edf2eb;height:7px;border-radius:6px;overflow:hidden;margin:0 0 12px}.range18 div{height:100%;background:#20805a}
+.chart18{display:flex;height:160px;align-items:flex-end;gap:4px;border-bottom:1px solid var(--line)}.chart18 button{flex:1;padding:0;min-width:0;border:none;border-radius:5px 5px 0 0;background:#16805b;min-height:4px}.chart18 button:hover,.chart18 button:focus,.chart18 button.active{background:#efb541}
+.bad18{color:#a44820;font-weight:bold}.fine18{color:#087452}.labels18{display:flex;justify-content:space-between;font-size:12px;margin-top:6px}
+@media(min-width:1510px){.controls{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:1240px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.split18{grid-template-columns:1fr;gap:0}}
+@media(max-width:640px){.controls{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px;gap:10px}.controls input,.controls select{padding:6px;font-size:13px}.kpi{gap:8px}.kpi>div,.block18{padding:12px}.kpi b{font-size:17px}.pair18{flex-wrap:wrap;font-size:14px}.pair18 span{min-width:110px}.bar18{font-size:12px}.chart18{gap:2px}}

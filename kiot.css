@@ -1,0 +1,10 @@
+#connection .connect,.bar,.product,.countline{display:flex;align-items:center;gap:15px;justify-content:space-between;flex-wrap:wrap}
+.connect{background:#084a34;border-radius:20px;color:white;padding:22px}.connect small{color:#d6ebe1;margin-top:5px}.connect b{font-size:21px}.connect button{color:#0b4535}.connect .buttons{margin:0}
+.connect button.primary{color:#133826;background:#ffe398}.statusDot{display:inline-block;border-radius:50%;width:11px;height:11px;background:#ffe398;margin-right:10px}.statusDot.on{background:#8bdd9a}
+.bar{margin-top:20px}.bar label,.mapField{display:grid;gap:6px;font-size:14px;color:#476253;flex:1}.bar select,.mapField select{width:100%;color:#123d30;font-size:16px}.bar>div{flex:1}
+.product{display:grid;grid-template-columns:1.5fr 1fr 1fr 90px;border-top:1px solid var(--line);padding:16px 0;font-size:15px}
+.product img{height:54px;width:54px;object-fit:cover;border-radius:12px}.cake{display:flex;align-items:center;gap:10px;min-width:0}
+.product input{min-height:20px;width:20px;accent-color:#075438}.product label{display:flex;align-items:center;gap:5px;cursor:pointer;min-height:44px}
+.product strong{color:#925011}.countline{margin:14px 0}.countline b{font-size:17px}
+#confirmBox p{white-space:pre-line;overflow-wrap:anywhere}.box h2{margin-bottom:10px}.actionLink{display:inline-block;padding:11px 0;font-weight:bold}
+@media(max-width:980px){aside nav{display:grid;grid-template-columns:1fr 1fr;gap:3px;overflow:visible}aside nav a{white-space:normal;padding:9px 6px;justify-content:center;text-align:center}.shortcuts{display:none}.product{grid-template-columns:1fr 1fr;gap:8px}.cake{grid-column:1/-1}.product label,.product>.good{grid-column:1/-1}.bar{display:grid;grid-template-columns:minmax(0,1fr)}.connect{padding:16px}.connect b{font-size:19px}.intro{align-items:start;flex-wrap:wrap}.page h1{font-size:30px}}

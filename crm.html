@@ -1,0 +1,38 @@
+<!doctype html><html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Sạch · CRM khách hàng</title><link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="store.css"><link rel="stylesheet" href="admin.css"><link rel="stylesheet" href="crm.css">
+<script defer src="data.js"></script><script defer src="governance.js"></script><script defer src="security-core.js"></script><script defer src="order-service.js"></script><script defer src="loyalty-service.js"></script>
+<script defer src="store-service.js"></script><script defer src="marketing-service.js"></script>
+<script defer src="crm-service.js"></script><script defer src="crm.js"></script></head>
+<body><aside>
+<a class="brand" href="./"><img src="assets/logo.webp" alt="">9 Sạch</a>
+<div class="sideTitle">CRM KHÁCH HÀNG</div>
+<nav><a href="#profiles">Hồ sơ khách hàng</a><a href="#segments">Phân khúc RFM</a><a href="#tastes">Sở thích mua bánh</a><a href="#care" id="careLink">Chăm sóc lại</a></nav>
+<section class="shortcuts"><div class="sideTitle">TRUY CẬP NHANH</div><a href="admin.html">Quản trị tổng</a><a id="marketingLink" href="marketing.html">Marketing và O2O</a><a id="reportLink" href="reports.html">Báo cáo điều hành</a><a href="./">Tiệm bánh</a></section>
+<div class="sideFoot"><span class="demo">BẢN DEMO</span><p>Hồ sơ giả lập · Không gửi tin thật</p></div></aside>
+<main><div id="denied" role="alert" hidden></div><div id="app" hidden>
+<div class="session"><label>Nguồn hồ sơ<select id="mode"><option value="local">Đơn mẫu M03</option><option value="sample">Minh họa riêng M09</option></select></label><button id="export">↓ Xuất CSV theo bộ lọc</button></div>
+<div class="page">
+<div class="intro"><div><div class="kicker" id="role"></div><h1 id="title"></h1></div><button id="compose" class="primary">Mô phỏng chăm sóc</button></div>
+<div id="notice"></div>
+<section id="summary"></section>
+<section class="panel filters" aria-label="Lọc hồ sơ">
+<input id="query" type="search" placeholder="Tìm tên, mã khách, mã đơn…" aria-label="Tìm khách hoặc mã đơn">
+<select id="branch" aria-label="Chi nhánh"></select><select id="segment" aria-label="Phân khúc"></select>
+<select id="source" aria-label="Nguồn gần nhất có đối chiếu"></select>
+<select id="cake" aria-label="Bánh mua nhiều nhất"></select>
+<select id="consent" aria-label="Đồng ý nhận ưu đãi"><option value="">Mọi trạng thái nhận tin</option><option value="yes">Đồng ý nhận</option><option value="no">Không nhận</option></select>
+<select id="sort" aria-label="Sắp xếp"><option value="latest">Mua gần nhất</option><option value="oldest">Lâu chưa mua nhất</option><option value="money">Chi tiêu cao nhất</option><option value="count">Mua nhiều lần nhất</option></select>
+<button id="clear">Xóa bộ lọc</button></section>
+<div class="infoRow"><span id="count"></span><span id="risk"></span></div>
+<div id="content"></div>
+<details class="method"><summary>Cách tính chỉ số và quy tắc phân nhóm mẫu</summary>
+<p>Hồ sơ ghép theo người đặt mẫu. Chỉ đơn hoàn tất được tính vào chi tiêu, tần suất và sở thích, không gồm phí giao. Bộ lọc chi nhánh tính lại các chỉ số trong phạm vi đang xem. Trạng thái nhận ưu đãi dùng lựa chọn mới nhất trên toàn chuỗi.</p>
+<p>R là số ngày từ lần mua cuối theo giờ Việt Nam. Các mốc 7, 30, 60 và 90 ngày tương ứng điểm 5 đến 2, sau đó là 1. F và M tăng từ 1 đến 5 khi số đơn đạt 2, 3, 5, 8 và chi tiêu đạt 250.000, 500.000, 900.000, 1.500.000 ₫.</p>
+<p>Ưu tiên cảnh báo khi quá 90 ngày chưa mua, sau đó đến nhóm quá 60 ngày. Trong 60 ngày gần đây, khách có từ 5 đơn và tổng tiền bánh từ 900.000 ₫ là VIP. Các hồ sơ còn lại có 1 đơn là khách mới, từ 2 đơn là khách quay lại. Khách chưa mua không có điểm RFM.</p>
+<p>Tỷ lệ mua lại là số hồ sơ có từ 2 đơn hoàn tất chia số hồ sơ đã mua. Tần suất được quy đổi về 30 ngày với thời gian quan sát tối thiểu 30 ngày. CLV 12 tháng minh họa = tổng tiền bánh × 365 / số ngày từ lần mua đầu đến nay, chỉ tính khi có từ 2 đơn và đủ 30 ngày quan sát. Đây là giá trị doanh thu quy đổi, chưa tính lợi nhuận hay xác suất rời bỏ.</p>
+<p>Nguồn là kênh gần nhất có phiên M08 cho phép đối chiếu hồ sơ. Đồng ý đo lường tách riêng với đăng ký nhận ưu đãi. Thông tin nhận tin chỉ dùng cho mô phỏng trên trình duyệt này.</p></details>
+</div></div></main>
+<dialog id="drawer" aria-labelledby="sheetTitle"></dialog><div id="toast" role="status"></div>
+</body></html>

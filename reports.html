@@ -1,0 +1,30 @@
+<!doctype html><html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Sạch · Báo cáo điều hành</title><link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="store.css"><link rel="stylesheet" href="reports.css">
+<script defer src="data.js"></script><script defer src="governance.js"></script><script defer src="security-core.js"></script><script defer src="inventory-service.js"></script>
+<script defer src="order-service.js"></script><script defer src="store-service.js"></script><script defer src="report-service.js"></script><script defer src="reports.js"></script></head>
+<body>
+<header><div class="container top"><a href="./" class="brand"><img src="assets/logo.webp" alt="">9 Sạch</a><span class="demo">BẢN DEMO</span><a class="return" href="admin.html">← Quản trị tổng</a></div></header>
+<main class="container" id="screen" hidden>
+<div class="intro"><div><div class="kicker" id="role"></div><h1>Báo cáo điều hành</h1></div><div class="actions">
+<button id="refresh" aria-label="Làm mới dữ liệu" title="Làm mới dữ liệu">↻</button>
+<button class="primary" id="download"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v13m-5-5 5 5 5-5M3 14v7h18v-7"/></svg> Xuất CSV</button></div></div>
+<section class="filters panel" aria-label="Bộ lọc báo cáo">
+<label>Nguồn dữ liệu<select id="source"></select></label>
+<label>Ngày tạo đơn<select id="period"><option value="1">Hôm nay</option><option value="7">7 ngày qua</option><option value="30" selected>30 ngày qua</option><option value="90">90 ngày qua</option><option value="custom">Tùy chọn</option></select></label>
+<label>Loại hình<select id="type"></select></label><label>Chi nhánh<select id="branch"></select></label><label>Cách nhận<select id="mode"></select></label>
+<div id="dates" hidden><label>Từ ngày<input type="date" id="from"></label><label>Đến ngày<input type="date" id="to"></label></div>
+</section>
+<div class="meta"><span id="origin"></span><button id="clear">Xóa bộ lọc</button></div>
+<div id="error" role="alert" hidden></div>
+<div id="bodyReports" hidden>
+<nav id="views" aria-label="Nội dung báo cáo"><button data-tab="overview">Tổng quan</button><button data-tab="stores">Chi nhánh</button><button data-tab="bakes">Sản phẩm</button><button data-tab="operations">Vận hành <span id="alerts"></span></button></nav>
+<div id="empty" hidden></div>
+<div id="view"></div>
+<details class="guide"><summary>Cách tính và phạm vi dữ liệu</summary>
+<p>Kỳ báo cáo dựa trên ngày tạo đơn theo giờ Việt Nam. Tuần bắt đầu từ thứ Hai. Ngày, tuần hoặc tháng ở hai đầu biểu đồ chỉ tính phần nằm trong khoảng đã chọn. Kỳ trước có cùng số ngày liền kề.</p>
+<p>Doanh thu là tiền bánh của đơn hoàn tất, chưa gồm phí giao. Giá trị đơn trung bình (AOV) bằng doanh thu chia số đơn hoàn tất. Tỷ lệ hoàn tất, khách hủy, cửa hàng từ chối và cách nhận đều tính trên tổng đơn đã lọc. Dấu “—” nghĩa là chưa đủ dữ liệu.</p>
+<p>Thời gian xử lý tính từ lúc tạo đến khi hoàn tất, kể cả thời gian chờ của đơn đặt trước. Thời gian xác nhận chỉ tính đơn đã được cửa hàng xác nhận. Quá hạn dùng các mốc xử lý của M04. Cảnh báo kho là ảnh chụp trạng thái M05 hiện tại theo chi nhánh, không theo kỳ hay cách nhận.</p>
+<p>Đơn M03 và M04 được đọc từ trình duyệt này. Dữ liệu minh họa M07 được tạo riêng cho 180 ngày gần nhất, không ghi vào đơn hàng hay tồn kho. Tên và loại hình chi nhánh theo cấu hình hiện tại của M06.</p></details>
+</div></main><div id="fail" hidden role="alert"></div><div id="toast" role="status"></div></body></html>

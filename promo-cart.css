@@ -1,0 +1,7 @@
+.offers{padding:16px;background:#f2f7ec;border:1px dashed #9eb499;border-radius:15px;margin:18px 0;font-size:15px;color:#124430}
+.offers small{display:block;margin:5px 0;line-height:1.45;color:#475f51}
+.offers .couponField,.offers .couponChoice{display:flex;align-items:center;gap:8px;justify-content:space-between;margin:10px 0}
+.offers input{min-width:0;width:100%;border:1px solid #ced9d0;background:white;font-size:16px;padding:10px;min-height:44px;border-radius:10px;color:#113f30}
+.offers button{padding:9px 13px;min-height:42px;border-radius:11px;background:#085039;color:white;font-weight:bold;white-space:nowrap;font-size:14px;width:auto}
+.offers .picked{background:#ffedbe;border-radius:10px;padding:10px;margin:9px 0}.offers .picked button{background:none;text-decoration:underline;color:#753e16}
+.offers summary{cursor:pointer;padding:7px 0;font-weight:bold}.offers .couponChoice{border-top:1px solid #ccddca;padding-top:10px}

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Sạch · Tồn kho và giao hàng</title>
+<link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="store.css"><link rel="stylesheet" href="inventory.css">
+<script defer src="data.js"></script><script defer src="governance.js"></script><script defer src="security-core.js"></script><script defer src="inventory-service.js"></script><script defer src="inventory.js"></script>
+</head>
+<body>
+<header><div class="container top">
+<a class="brand" href="./"><img src="assets/logo.webp" alt="">9 Sạch</a><span class="demo">BẢN DEMO</span>
+<a class="return" id="back" href="store.html">← Quản lý đơn</a></div></header><div class="container identity" id="identity" hidden></div>
+<main id="screen" class="container" hidden>
+<div class="intro"><div><div class="kicker">QUẢN LÝ CỬA HÀNG</div><h1>Sản phẩm và giao hàng</h1></div>
+<div class="field"><label for="shop">Chi nhánh đang chỉnh sửa</label><select id="shop"></select></div></div>
+<div class="tools"><span>Giá, tồn kho và vùng giao chỉ là dữ liệu mẫu trên trình duyệt này.</span><button type="button" id="resetOne">Khôi phục chi nhánh</button></div>
+<div role="alert" id="conflict" hidden></div>
+<form id="settings" novalidate>
+<section id="numbers" aria-label="Tổng quan tồn kho"></section>
+<div class="layout">
+<section class="panel stock">
+<div class="head"><div><h2>Danh sách bánh</h2><small>Nhập số lượng còn có thể bán.</small></div>
+<select id="filter" aria-label="Lọc sản phẩm"><option value="all">Tất cả bánh</option><option value="low">Sắp hết</option><option value="empty">Hết bánh</option><option value="hidden">Ngưng bán</option></select></div>
+<div class="sku labels"><span>SẢN PHẨM</span><span>GIÁ BÁN (₫)</span><span>TỒN KHẢ DỤNG</span><span>BÁN</span></div>
+<div id="products"></div>
+<p id="noMatch" hidden>Không có bánh phù hợp.</p>
+<div class="note"><b>Cách tính tồn kho</b><p>Đơn web mới trừ tồn ngay khi khách xác nhận. Khách hủy hoặc cửa hàng từ chối sẽ hoàn lại số lượng. Đơn mẫu thử tạo ở trang quản lý không trừ tồn.</p>Tắt bán để ẩn bánh trên website của chi nhánh này mà vẫn giữ số lượng.</div>
+</section>
+<aside>
+<section class="panel card"><div class="space"><h2>Nhận đơn</h2><label class="switch"><input id="accept" type="checkbox" aria-label="Nhận đơn mới"><span></span></label></div>
+<p id="acceptNote"></p>
+<div class="duo"><label>Mở cửa<select id="open"></select></label><label>Đóng cửa<select id="close"></select></label></div>
+<small>Giờ Việt Nam · Áp dụng mỗi ngày. Khách có thể đặt trước với giờ nhận trong khung này.</small>
+</section>
+<section class="panel card"><div class="space"><h2>Giao tận nơi</h2><label class="switch"><input id="delivery" type="checkbox" aria-label="Cho phép giao tận nơi"><span></span></label></div>
+<p id="deliveryNote"></p>
+<fieldset id="zones">
+<div class="region"><b>Vùng A</b><span id="rangeA"></span></div>
+<div class="duo"><label>Đến (km)<input type="number" id="near" step="0.1" min="0.1" max="99.9" inputmode="decimal"></label><label>Phí giao (₫)<input type="number" id="feeA" min="0" step="1" inputmode="numeric"></label></div>
+<div class="region"><b>Vùng B</b><span id="rangeB"></span></div>
+<div class="duo"><label>Đến (km)<input type="number" id="far" step="0.1" min="0.2" max="100" inputmode="decimal"></label><label>Phí giao (₫)<input type="number" id="feeB" min="0" step="1" inputmode="numeric"></label></div>
+<small>Phí 0 ₫ là miễn phí. Khách chọn vùng mẫu, không định vị địa chỉ thật.</small>
+</fieldset>
+</section>
+</aside>
+</div>
+<div class="savebar"><div id="feedback" role="status"></div><div class="actions"><button type="button" id="discard">Bỏ thay đổi</button><button class="primary" id="save" type="submit">Lưu thay đổi</button></div></div>
+</form>
+</main>
+<div id="fail" hidden role="alert"></div>
+<dialog id="confirmBox"><h2 id="askTitle"></h2><p id="askBody"></p><button class="primary wide" id="proceed">Xác nhận</button><button class="wide" id="cancel">Quay lại</button></dialog>
+</body></html>

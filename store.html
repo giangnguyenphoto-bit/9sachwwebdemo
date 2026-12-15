@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Sạch · Quản lý đơn tại cửa hàng</title>
+<link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="store.css">
+<script defer src="data.js"></script><script defer src="governance.js"></script><script defer src="security-core.js"></script><script defer src="inventory-service.js"></script><script defer src="delivery-service.js"></script><script defer src="order-service.js"></script><script defer src="loyalty-service.js"></script><script defer src="promo-service.js"></script>
+<script defer src="store-service.js"></script><script defer src="store.js"></script>
+<script defer src="counter12.js"></script><script defer src="marketing-service.js"></script><script defer src="aff-service.js"></script></head>
+<body>
+<header><div class="container top">
+<a class="brand" href="./"><img src="assets/logo.webp" alt="">9 Sạch</a>
+<span class="demo">BẢN DEMO</span><a class="return" href="./">← Về tiệm bánh</a>
+</div></header><div class="container identity" id="identity" hidden></div>
+<main class="container" id="board" hidden>
+<div class="intro"><div><div class="kicker">QUẢN LÝ CỬA HÀNG</div><h1>Đơn hàng</h1></div>
+<button class="primary" id="counter12" hidden>Tích điểm tại quầy</button><div class="field"><label for="branch">Chi nhánh</label><select id="branch"></select></div></div>
+<a id="shipLink" class="reportsLink" hidden href="delivery.html">Điều phối giao hàng →</a> <a id="reportLink" class="reportsLink" hidden href="reports.html">Báo cáo chi nhánh →</a> <a id="stockLink" hidden href="inventory.html">Sản phẩm, tồn kho và giao hàng →</a><div class="tools"><div id="scope"></div><select id="period" aria-label="Thời gian tạo đơn"><option value="all">Tất cả ngày tạo</option><option value="today">Tạo hôm nay</option></select></div>
+<section id="numbers" aria-label="Thống kê chi nhánh"></section>
+<div id="alert" role="status"></div>
+<section class="panel">
+<div class="toolbar"><input id="lookup" type="search" placeholder="Tìm mã đơn hoặc tên bánh" aria-label="Tìm mã đơn hoặc tên bánh"><select id="mode" aria-label="Cách nhận bánh"><option value="">Mọi cách nhận</option><option value="pickup">Nhận tại quầy</option><option value="delivery">Giao tận nơi</option></select>
+<select id="orderBy" aria-label="Sắp xếp đơn"><option value="priority">Ưu tiên quá hạn</option><option value="recent">Đơn mới nhất</option><option value="time">Giờ nhận gần nhất</option></select></div>
+<nav id="tabs" aria-label="Lọc đơn hàng"></nav>
+<div id="rows"></div></section>
+<div class="bottom"><div><strong>Chỉ dùng dữ liệu mô phỏng trên trình duyệt này.</strong><br>Giờ Việt Nam · Không gửi thông báo hay điều phối tài xế thật.<br>Ngưỡng mẫu gồm 5 phút xác nhận và 20 phút dành cho giao hàng.</div>
+<button id="seed"></button></div>
+</main>
+<div id="fail" role="alert" hidden></div>
+<dialog id="sheet" aria-labelledby="sheetTitle"></dialog>
+<div id="toast" role="status"></div>
+</body></html>

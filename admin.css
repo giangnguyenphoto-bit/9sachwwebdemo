@@ -1,0 +1,58 @@
+body{--side:242px;background:#f6f7f2}
+aside{background:#073f30;position:fixed;inset:0 auto 0 0;width:var(--side);display:flex;flex-direction:column;padding:27px 16px;color:#fafff6;overflow:auto}
+.brand{padding-left:11px}.sideTitle{color:#aacbbb;font-weight:bold;font-size:11px;letter-spacing:1.7px;margin:37px 12px 11px}
+nav,.shortcuts{display:grid;gap:5px}
+nav a,.shortcuts a{display:flex;align-items:center;gap:13px;padding:13px 14px;border-radius:11px;font-weight:600;color:#e2f2e8}
+nav svg{width:21px;height:21px;flex-shrink:0}
+nav a:hover,.shortcuts a:hover{background:#ffffff12}nav a[aria-current=page]{color:#133826;background:#ffe398}
+.shortcuts a{color:#c7ded1;font-size:14px;padding:8px 14px;font-weight:400}
+.sideFoot{margin-top:auto;padding:42px 12px 0;color:#c8dfd2;font-size:13px}
+main{margin-left:var(--side)}
+.session,.session label,.barFilters,.actions,.chips,.shopInfo,.setting,.editActions,.heading{display:flex;align-items:center;gap:12px}
+.session{background:white;padding:14px 3.5%;border-bottom:1px solid var(--line);justify-content:space-between;font-size:14px}
+.session label{color:var(--muted)}#actor{font-weight:600;color:var(--ink);max-width:310px}
+#online{font-weight:600}#online:before{content:'';display:inline-block;width:9px;height:9px;margin-right:9px;border-radius:50%;background:#24975f;box-shadow:0 0 0 4px #e9f5eb}
+#online.stop:before{background:#be4d2e;box-shadow:0 0 0 4px #fff1e6}
+.page{padding:0 3.5% 60px;max-width:1440px;margin:auto}
+.intro{margin:32px 0 12px}h1{font-size:clamp(32px,3.2vw,44px)}.kicker{font-size:11px}
+#hint{font-size:14px;color:var(--muted);max-width:840px;line-height:1.55}
+#summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+#summary:not(:empty){margin:23px 0}
+.metric{display:flex;flex-direction:column-reverse;gap:4px;padding:19px;font-weight:500}.metric b{margin:0;font-size:32px}
+.barFilters{flex-wrap:wrap;margin:18px 0 14px}.barFilters input{min-width:140px;flex:1}.barFilters select{font-size:14px;min-width:0}
+table{border-collapse:collapse;width:100%;text-align:left;background:white;font-size:14px}
+th{font-size:12px;color:#63736b;background:#edf1e9;padding:14px 16px}
+td{padding:16px;vertical-align:middle;border-top:1px solid var(--line);overflow-wrap:anywhere}
+td small{margin-top:4px;font-size:12px;max-width:340px}td:last-child{text-align:right}
+td button,.setting button{min-height:36px;font-size:13px;padding:7px 12px;white-space:nowrap}
+td .pill{white-space:nowrap}tr:hover{background:#fbfcf7}
+.shopInfo img{height:59px;width:60px;object-fit:cover;border-radius:13px}.shopInfo .symbol{flex:none;display:grid;place-items:center;width:42px;height:42px;background:#e9f3e4;color:#23633e;border-radius:13px}
+.symbol.partner{background:#fff1cf;color:#8d5d12}
+.symbol svg{width:22px;height:22px}
+.panel+.panel{margin-top:18px}.sectionHead{padding:20px 22px 12px}.sectionHead h2{margin:0 0 5px}.setting{padding:17px 22px;justify-content:space-between;border-top:1px solid var(--line);gap:20px}
+.setting span{min-width:0;overflow-wrap:anywhere}.setting small{margin-top:4px}
+.chips{flex-wrap:wrap;margin-top:16px}.chips a,.chips button{padding:11px 15px;border-radius:12px;border:1px solid var(--line);background:white;color:var(--green);font-weight:600;font-size:14px}
+label.block{display:block;font-weight:600;margin:16px 0 6px;font-size:14px}
+.block input,.block select{width:100%;display:block;margin-top:7px;font-weight:400;font-size:16px}
+label.check{display:flex;align-items:flex-start;gap:10px;padding:12px 0;font-size:14px}
+input[type=checkbox]{width:19px;height:19px;min-height:0;flex:none;accent-color:var(--green);margin:1px 0}
+select:disabled,input:disabled{opacity:.55}
+.checkboxList{max-height:222px;overflow:auto;border:1px solid var(--line);padding:0 14px;border-radius:10px}.checkboxList label+label{border-top:1px solid var(--line)}
+.editActions{margin-top:18px;justify-content:flex-end}.explain{color:#536b5b;background:#edf4e8;padding:14px;font-size:14px;border-radius:12px;line-height:1.55}
+.error{color:#a13b1a;font-size:14px;margin:10px 0}
+dialog{padding-bottom:24px}.editActions button{flex:1}
+.panelFoot{padding:15px 18px;background:white;text-align:center;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.toolsTitle{margin:24px 0 12px}
+@media(max-width:1150px){body{--side:204px}aside{padding:22px 10px}nav a{font-size:14px;gap:9px}td,th{padding:12px 9px}.shopInfo{gap:8px}.shopInfo .symbol{display:none}.page{padding-inline:2.5%}}
+@media(max-width:980px){aside{position:static;width:100%;padding:12px 3% 10px;display:block}main{margin:0}.sideTitle,.sideFoot{display:none}.brand{font-size:22px;padding:0}.brand img{width:39px}nav,.shortcuts{display:flex;overflow:auto}nav{margin-top:12px}nav a,.shortcuts a{white-space:nowrap;padding:9px 11px}.shortcuts a{font-size:13px;padding:8px 10px 2px}.session{padding:12px 3%}.page{padding-inline:3%}.metric b{font-size:26px}.metric{padding:15px}}
+@media(max-width:750px){
+ .intro{margin-top:20px}.intro #actions:empty{display:none}#actions button{width:100%}
+ .session,.session label{flex-wrap:wrap;gap:7px;font-size:13px}.session label{width:100%;justify-content:space-between}#actor{max-width:100%;font-size:14px}
+ #summary{grid-template-columns:1fr 1fr;gap:8px}.metric{min-height:0;padding:14px}.metric b{font-size:25px}
+ .barFilters{gap:7px}.barFilters input{flex-basis:100%;font-size:16px}.barFilters select{flex:1;padding:7px;font-size:13px}
+ table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 15px;border-top:1px solid var(--line)}tr:first-child{border:0}
+ td{border:0;padding:5px 0;display:flex;align-items:center;gap:12px;justify-content:space-between;text-align:right}
+ td:first-child{text-align:left;display:block;font-size:16px}td:not(:first-child):before{content:attr(data-label);font-size:12px;color:var(--muted);text-align:left;flex-shrink:0}
+ td small{max-width:100%}.shopInfo .symbol{display:grid}.setting{padding:15px;gap:9px}.setting small{font-size:12px}.setting b{font-size:14px}
+ .page{padding-bottom:36px}
+}

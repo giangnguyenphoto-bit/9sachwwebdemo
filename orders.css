@@ -1,0 +1,30 @@
+#myOrders{font-size:15px;font-weight:600;border-bottom:3px solid transparent;padding:12px 0;white-space:nowrap}
+#myOrders:hover{border-color:#f2b717}
+.order .hint{font-size:14px;line-height:1.5;color:#495c4c;background:#fff5d4;padding:12px 14px;border-radius:12px}
+.order .tick{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.5;font-weight:500;cursor:pointer;padding:7px 0;margin:5px 0}
+.tick input{margin:1px 0 0;accent-color:var(--green);width:19px;height:19px;flex-shrink:0}
+.permissions{margin-top:18px;border-top:1px solid var(--line)}
+.order select{padding:10px;font-size:15px;text-overflow:ellipsis}
+.order dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 16px;line-height:1.4;border-top:1px solid var(--line);padding-top:18px}
+.order dt{color:#607266}
+.order dd{margin:0;text-align:right;overflow-wrap:anywhere}
+.order .ticket{display:grid;width:100%;grid-template-columns:58px minmax(0,1fr) 20px;text-align:left;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ticket img{width:58px;height:64px;border-radius:12px;object-fit:cover}
+.ticketstatus{display:block;margin-top:6px;color:var(--green);font-size:14px;font-weight:bold}
+.receipt{margin:22px 0 18px;background:#eaf5df;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:16px;border-radius:14px}
+.receipt span{font-size:14px;color:#185633}
+.timeline{list-style:none;margin:18px 0 0 9px;padding:0}
+.timeline li{position:relative;padding:0 0 19px 22px;border-left:2px solid #dfe5dc;color:#6a756b}
+.timeline li:last-child{border-color:transparent;padding-bottom:2px}
+.timeline li:before{content:"";position:absolute;left:-8px;top:1px;width:10px;height:10px;border:2px solid #c6d0c7;border-radius:50%;background:white}
+.timeline .done{color:#075735;font-weight:bold}
+.timeline small{font-weight:400}
+.timeline .done:before{background:#15754e;border-color:#15754e;box-shadow:0 0 0 3px #ecf6ed}
+.timeline .done:has(+.done){border-color:#15754e}
+.order .danger,.timeline .stopped{color:#a12a22}
+.timeline .stopped:before,.order .cancelOrder{background:#a12a22;border-color:#a12a22}
+@media(min-width:791px) and (max-width:1150px){nav{gap:13px}.bar{gap:9px}#basket span{display:none}.brand small{display:none}}
+@media(min-width:791px) and (max-width:970px){.bar .brand span{display:none}.bar .brand img{width:40px}nav a,#myOrders{font-size:14px}#store{padding:0 8px}}
+@media(max-width:790px){#myOrders{font-size:14px;padding:8px 0}nav{gap:5px}nav a{white-space:nowrap}}
+@media(max-width:435px){nav a,#myOrders{font-size:13px}nav a i{display:none}.order select{font-size:16px}.order dl{font-size:14px}}
+@media(max-width:365px){nav a,#myOrders{font-size:12px}nav{gap:3px}.order .ticket{grid-template-columns:42px minmax(0,1fr) 16px;gap:6px}.ticket img{width:42px;height:48px}}

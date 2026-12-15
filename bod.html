@@ -1,0 +1,17 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Sạch · Điều hành BOD</title><link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="store.css"><link rel="stylesheet" href="admin.css"><link rel="stylesheet" href="security.css"><link rel="stylesheet" href="promos.css">
+<script defer src="data.js"></script><script defer src="governance.js"></script><script defer src="security-core.js"></script><script defer src="order-service.js"></script><script defer src="store-service.js"></script><script defer src="marketing-service.js"></script><script defer src="crm-service.js"></script><script defer src="loyalty-service.js"></script><script defer src="inventory-service.js"></script><script defer src="partner-service.js"></script><script defer src="report-service.js"></script><script defer src="delivery-service.js"></script><script defer src="aff-service.js"></script><script defer src="board-service.js"></script><script defer src="board-export.js"></script><script defer src="bod.js"></script><link rel="stylesheet" href="bod.css"></head>
+<body><aside><a href="admin.html" class="brand"><img src="assets/logo.webp" alt="">9 Sạch</a><div class="sideTitle">M18 / ĐIỀU HÀNH</div>
+<nav><a href="#home">Tổng quan</a><a href="#stores">Chi nhánh</a><a href="#sales">Kênh bán</a><a href="#cost">Chi phí</a></nav>
+<section class="shortcuts"><div class="sideTitle">TRUY CẬP NHANH</div><a href="reports.html">Báo cáo M07</a><a href="partners.html">Đối tác M17</a><a href="admin.html">Quản trị tổng</a></section></aside>
+<main><div class="session"><a href="admin.html">← Quản trị tổng</a><span>9 Sạch · Dữ liệu giả lập</span></div><div class="page">
+<div class="intro"><div><div class="kicker">9 SẠCH / M18 · BOD</div><h1>Điều hành kinh doanh</h1></div><div id="exports" hidden><button id="csv">CSV</button> <button id="excel" class="primary">Xuất Excel</button></div></div>
+<div class="controls">
+<label>Nguồn<select id="source"><option value="demo">Minh họa M07</option><option value="local">Đơn trên máy</option></select></label>
+<label>Kỳ<select id="unit"><option value="day">Ngày</option><option value="week">Tuần</option><option selected value="month">Tháng</option><option value="quarter">Quý</option><option value="year">Năm</option></select></label>
+<label>Đến ngày<input id="date" type="date"></label>
+<label>Loại hình<select id="type"><option value="">Toàn hệ thống</option><option value="company">Công ty</option><option value="partner">Nhượng quyền</option></select></label>
+<label>Khu vực<select id="area"></select></label><label>Cửa hàng<select id="branch"></select></label>
+</div>
+<div class="bar18"><span id="period"></span><button id="clear">Đặt lại</button></div>
+<div id="result"></div></div></main><div id="note" role="status"></div></body></html>

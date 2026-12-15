@@ -1,0 +1,5 @@
+#walletLink[hidden]{display:none}
+.walletOpen{display:block;margin:12px 0;color:#075735;font-weight:bold;font-size:14px;text-decoration:underline}
+@media(min-width:791px) and (max-width:1280px){.bar nav{gap:12px}.bar{gap:8px}#basket span,.brand small{display:none}}
+@media(min-width:791px) and (max-width:1040px){.bar .brand span{display:none}.bar nav{gap:8px}.bar nav a,#myOrders{font-size:13px}}
+@media(max-width:490px){.bar nav{justify-content:space-between;gap:6px;overflow:auto;scrollbar-width:none}.bar nav a,#myOrders{font-size:12px;white-space:nowrap}.bar nav i{display:none}}

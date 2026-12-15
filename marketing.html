@@ -1,0 +1,28 @@
+<!doctype html><html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Sạch · Marketing và O2O</title><link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="store.css"><link rel="stylesheet" href="admin.css"><link rel="stylesheet" href="marketing.css">
+<script defer src="data.js"></script><script defer src="governance.js"></script><script defer src="security-core.js"></script><script defer src="order-service.js"></script>
+<script defer src="store-service.js"></script><script defer src="marketing-service.js"></script><script defer src="qr-local.js"></script>
+<script defer src="marketing.js"></script></head>
+<body>
+<aside><a class="brand" href="./"><img src="assets/logo.webp" alt="">9 Sạch</a>
+<div class="sideTitle">MARKETING VÀ O2O</div>
+<nav><a href="#overview">Tổng quan</a><a href="#campaigns">Chiến dịch</a><a href="#links">Liên kết và QR</a><a href="#shops">O2O tại cửa hàng</a></nav>
+<section class="shortcuts"><div class="sideTitle">TRUY CẬP NHANH</div><a id="promoJump" href="promos.html">Khuyến mãi O2O ↗</a><a id="crmJump" hidden href="crm.html">CRM khách hàng ↗</a><a href="admin.html">Quản trị tổng ↗</a><a id="report" href="reports.html">Báo cáo điều hành ↗</a><a href="./">Tiệm bánh ↗</a></section>
+<div class="sideFoot"><span class="demo">BẢN DEMO</span><p>Chỉ lưu trong trình duyệt.<br>Không gửi dữ liệu ra ngoài.</p></div></aside>
+<main><div id="denied" hidden></div><div id="app" hidden>
+<div class="session"><label>Nguồn số liệu<select id="dataset"><option value="local">Phiên đã đồng ý trên thiết bị</option><option value="example">Minh họa riêng M08</option></select></label><button id="export">↓ Xuất CSV</button></div>
+<div class="page">
+<div class="intro"><div><div class="kicker">9 SẠCH / MARKETING</div><h1 id="title"></h1></div><button id="add" class="primary">＋ Tạo liên kết</button></div>
+<div id="sourceNote"></div>
+<div class="barFilters"><select id="campaign" aria-label="Chiến dịch"></select><select id="channel" aria-label="Nguồn khách"></select><select id="shop" aria-label="Chi nhánh đích"></select><button id="clear">Xóa bộ lọc</button></div>
+<div id="result"></div>
+<details class="method"><summary>Cách ghi nhận và tính chỉ số</summary>
+<p>Phạm vi là toàn bộ thời gian của các liên kết đã lọc. Mỗi phiên đo bắt đầu khi khách đồng ý qua liên kết M08, kết thúc sau 30 phút hoặc khi tạo một đơn. Phiên mới thay thế phiên cũ trên thẻ này. Các bước đã đạt chỉ tính một lần. Đơn thử M04 và đơn không có phiên đồng ý được loại khỏi báo cáo.</p>
+<p>Doanh thu là tổng tiền bánh của đơn hoàn tất, không gồm phí giao. Tỷ lệ chuyển đổi bằng đơn hoàn tất chia phiên đồng ý. Chi phí mỗi đơn (CPA) bằng chi phí thực chi chia số đơn hoàn tất. ROAS bằng doanh thu của các liên kết có chi phí dương chia tổng chi phí. Không có chi phí hoặc mẫu số thì hiển thị “—”.</p>
+<p>Khách mới là hồ sơ mẫu có lần hoàn tất đầu tiên quan sát được trong các phiên cho phép đối chiếu. Khách quay lại có ít nhất một lần hoàn tất tiếp theo. Một hồ sơ có thể thuộc cả hai nhóm. CAC ước tính bằng chi phí chia số hồ sơ mới quan sát được. Số liệu này chỉ mô phỏng, không xác định danh tính khách thật.</p>
+<p>O2O chỉ tính nguồn online và trạng thái Đã nhận bánh tại quầy. QR tại cửa hàng được tách riêng. Bộ lọc chi nhánh áp dụng theo điểm đích của liên kết. Bảng nơi xử lý dựa trên chi nhánh thực tế của đơn mẫu.</p>
+</details></div></div></main>
+<dialog id="editor" aria-labelledby="editTitle"></dialog><div role="status" id="toast"></div>
+</body></html>

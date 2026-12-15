@@ -1,0 +1,34 @@
+#denied{padding:44px;text-align:center}.page{max-width:1530px}#notice,.infoRow,.method{font-size:14px;color:var(--muted);line-height:1.55}
+#notice.sample{background:#fff0c7;padding:12px 15px;color:#744f0c;border-radius:12px}
+.session select{max-width:100%}#summary .metric{display:block;min-width:0;overflow-wrap:anywhere;font-size:14px}#summary .metric b{display:block;margin:6px 0;font-size:clamp(19px,1.8vw,28px)}
+.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:16px;gap:10px}
+.filters input,.filters select,.filters button{min-width:0;width:100%;font-size:14px;padding:9px}
+.infoRow,.rowLine,.headingRow,.segmentRow,.avatarLine,.breakdown,.cakeLine{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.infoRow{margin:15px 1px;flex-wrap:wrap}.infoRow strong{color:#904323}
+.panelTable{overflow:auto}.panelTable td,.panelTable th{padding:13px 12px;vertical-align:middle}
+.avatarLine,.cakeLine{justify-content:flex-start;min-width:0}
+.initial{border-radius:50%;width:38px;height:38px;background:#dff0e5;color:#075738;display:grid;place-items:center;font-weight:700;flex:none}
+.avatarLine small,.cakeLine small{margin-top:3px}
+.tag{display:inline-block;background:#e9efe8;color:#466250;padding:5px 9px;border-radius:18px;font-size:12px;font-weight:700;white-space:nowrap}
+.vip{background:#ffecad;color:#795200}.repeat{background:#dbf1df;color:#105d34}.risk,.lost{background:#ffdecf;color:#963e1d}.new{background:#deeaff;color:#245b82}
+.yes{color:#12663e}.no{color:#68736a}.money{font-weight:bold;white-space:nowrap}
+.headingRow{padding:19px;flex-wrap:wrap}.headingRow h2{font-size:19px}.headingRow small{margin:5px 0 0}
+.segmentRow{width:100%;border-radius:0;border-width:1px 0 0;border-color:var(--line);padding:16px 20px;display:grid;grid-template-columns:135px minmax(60px,1fr) 64px 140px;text-align:right}
+.segmentRow span:first-child{text-align:left}.barTrack{background:#eef2ed;border-radius:10px;height:12px;overflow:hidden}.barTrack i{display:block;height:100%;background:#217857;border-radius:10px}
+.cakeLine img{width:48px;height:48px;object-fit:cover;border-radius:11px}
+.method{margin:22px 0}.method summary{cursor:pointer;font-weight:600;color:var(--green)}
+#drawer .sheetHead{gap:8px}#drawer h2{font-size:20px}#drawer .section{border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+#drawer h3{margin:15px 0 8px}.rowLine{padding:9px 0;flex-wrap:wrap;font-size:14px}.rowLine b{max-width:100%;overflow-wrap:anywhere}
+#drawer .rowLine+.rowLine{border-top:1px solid #edf0eb}.orderBox{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.orderBox summary{cursor:pointer;line-height:1.6}.orderBox small{margin-top:5px}.score{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:12px 0}
+.score div{background:#edf5e8;padding:12px;border-radius:13px;color:#3d5a45;font-size:13px}.score b{display:block;font-size:21px}
+#drawer .primary{margin-top:16px;width:100%}.muted{color:var(--muted);font-size:13px}.panel .copy{padding:0 19px 20px;margin:0;line-height:1.6}
+#preview{white-space:normal;font-size:15px}.scrollList{max-height:190px;overflow:auto}.link{border:none;background:none;text-decoration:underline;font-size:13px;padding:3px;min-height:30px}
+@media(max-width:1200px){.filters{grid-template-columns:repeat(3,minmax(0,1fr))}.panelTable td,.panelTable th{font-size:13px;padding:11px 7px}.panelTable .initial{display:none}}
+@media(max-width:850px){.filters{grid-template-columns:1fr 1fr}#summary{grid-template-columns:1fr 1fr}.panelTable td,.panelTable th{padding:9px 6px;font-size:12px}}
+@media(max-width:750px){.panelTable td{font-size:14px;padding:5px 0}.panelTable .initial{display:grid}.filters{padding:12px;gap:8px}.filters select,.filters button{font-size:13px}.filters input{font-size:16px;grid-column:1/-1}.filters button{grid-column:1/-1}.segmentRow{padding:13px 10px;grid-template-columns:110px 1fr 40px}.segmentRow b:last-child{grid-column:2/-1;font-size:13px}#summary .metric{font-size:13px;padding:12px}#summary .metric b{font-size:19px}.session label,.session select,#export{width:100%}.page h1{font-size:32px}.intro{gap:10px}.session select{font-size:14px}.score div{padding:9px}.infoRow{font-size:13px}}
+@media(max-width:600px){
+ aside nav,aside .shortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:3px}
+ aside nav a,aside .shortcuts a{padding:7px 4px;white-space:normal;justify-content:center;text-align:center;min-height:38px}
+ aside .shortcuts{margin-top:6px;border-top:1px solid #ffffff30}
+}

@@ -1,0 +1,15 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9 Sạch · Đồng bộ KiotViet</title><link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="store.css"><link rel="stylesheet" href="admin.css"><link rel="stylesheet" href="security.css"><link rel="stylesheet" href="kiot.css">
+<script defer src="data.js"></script><script defer src="governance.js"></script><script defer src="security-core.js"></script>
+<script defer src="inventory-service.js"></script><script defer src="order-service.js"></script><script defer src="promo-service.js"></script><script defer src="store-service.js"></script>
+<script defer src="kiot-service.js"></script><script defer src="security-service.js"></script><script defer src="kiot.js"></script></head>
+<body><aside><a class="brand" href="admin.html"><img src="assets/logo.webp" alt="">9 Sạch</a><div class="sideTitle">M10 / KIOTVIET MẪU</div>
+<nav><a href="#shops">Ghép cửa hàng</a><a href="#catalog">Sản phẩm & tồn kho</a><a href="#orders">Chuyển đơn</a><a href="#history">Nhật ký đồng bộ</a></nav>
+<section class="shortcuts"><div class="sideTitle">TRUY CẬP NHANH</div><a href="security.html#sync">Bảo mật kết nối S06</a><a href="admin.html">Quản trị tổng</a><a href="./">Tiệm bánh</a></section>
+<div class="sideFoot">BẢN DEMO<br>Chỉ lưu trong trình duyệt</div></aside>
+<main><div class="session"><a href="admin.html">← Quản trị tổng</a><a href="security.html#devices" id="actor"></a></div>
+<div class="page"><div class="intro"><div><div class="kicker">9 SẠCH / M10 · MÔ PHỎNG</div><h1>Đồng bộ KiotViet</h1></div><button id="refresh">Làm mới</button></div>
+<div id="connection"></div><div id="workspace" hidden><div class="bar"><label>Cửa hàng 9 Sạch<select id="shop"></select></label><div id="remote"></div></div><div id="results"></div></div>
+</div></main><div role="status" id="note"></div>
+<dialog id="confirmBox"><form method="dialog"><h2 id="question"></h2><p id="summary"></p><div class="buttons"><button value="cancel">Hủy</button><button class="primary" value="yes">Xác nhận</button></div></form></dialog></body></html>

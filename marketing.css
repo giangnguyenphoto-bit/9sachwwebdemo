@@ -1,0 +1,27 @@
+#denied{padding:40px;text-align:center}
+#sourceNote{font-size:14px;color:#546859;margin-bottom:18px}.sampleNote{padding:13px 16px;border-radius:13px;background:#fff0c8;color:#75511a!important}
+.barFilters select{flex:1;min-width:0}.barFilters button{font-size:14px}
+#summary{margin-bottom:18px}.metric{min-width:0;flex-direction:column;align-items:flex-start;justify-content:start;gap:6px;padding:16px;overflow-wrap:anywhere}
+.metric b{font-size:clamp(19px,1.8vw,28px);letter-spacing:-.6px}.metric small{font-size:12px}
+.dual{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:16px;margin:16px 0}
+.dual .panel{margin:0;padding:20px}.dual h2{font-size:19px;margin-bottom:4px}
+.groupHead,.pairLine,.flowLabel,.rowBtns,.toolsRow{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.groupHead{padding:18px}.groupHead h2{font-size:19px}.groupHead small{margin-top:4px}
+.flowLabel{font-size:14px;margin-top:19px}.meter{height:14px;border-radius:5px;background:#eff2e9;overflow:hidden;margin-top:7px}
+.meter i{display:block;height:100%;background:#1d8058;border-radius:5px}.last i{background:#edae30}
+.pairLine{font-size:14px;border-bottom:1px solid var(--line);padding:11px 0}.pairLine:last-child{border:0}
+.rowBtns{justify-content:flex-end;gap:6px}.rowBtns button{padding:6px 9px}.statNote{font-size:13px;color:#556b5b;margin:13px 0}
+.method{margin:24px 0;color:#53695e;font-size:14px}.method summary{font-weight:bold;cursor:pointer}
+.toolsRow{margin:12px 0}.toolsRow button{font-size:14px}.dim{color:var(--muted)}.over{color:#a33919}.badge{display:inline-flex;font-size:12px;padding:4px 9px;background:#ecf4e7;color:#246244;border-radius:14px;font-weight:bold}
+.qr{width:min(100%,260px);margin:14px auto;border:1px solid var(--line);border-radius:10px;overflow:hidden}.qr svg{display:block;width:100%}
+textarea{width:100%;font:13px/1.4 monospace;border:1px solid #c8d4ca;padding:12px;resize:vertical;border-radius:12px;color:var(--ink);overflow-wrap:anywhere}
+fieldset{border:0;padding:0;margin:0;min-width:0}
+.twoFields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+a.primary{display:block;text-align:center;border-radius:12px;padding:13px;margin-top:14px;font-weight:bold}
+.explain strong{display:block;overflow-wrap:anywhere}.actionsM{display:flex;gap:8px;flex-wrap:wrap}.actionsM button{flex:1;font-size:14px}
+.noteLink{background:none;text-decoration:underline;color:var(--green);border:0;padding:3px;min-height:28px;font-size:13px}
+.compact{overflow:auto}.compact table{font-size:13px}.compact td,.compact th{padding:14px 10px;text-align:right}.compact td:first-child,.compact th:first-child{text-align:left}.compact td:first-child{max-width:205px}
+.compact td strong{overflow-wrap:anywhere}.compact td:not(:first-child){white-space:nowrap}
+@media(max-width:1100px){.barFilters select{min-width:145px}.compact td,.compact th{padding:12px 8px}.metric{padding:14px}}
+@media(max-width:850px){.dual{grid-template-columns:1fr}#summary{grid-template-columns:1fr 1fr}.intro h1{font-size:32px}}
+@media(max-width:750px){.barFilters{display:grid;grid-template-columns:1fr 1fr}.barFilters select{min-width:0}.compact td,.compact th{padding:5px 0}.compact td:first-child{max-width:none}.session label{min-width:0}#dataset{max-width:100%;width:100%}#export{width:100%;margin-top:5px}.metric b{font-size:20px}.metric{font-size:13px;padding:12px}.twoFields{grid-template-columns:1fr;gap:0}.dual .panel{padding:16px}.compact td:not(:first-child){white-space:normal}.rowBtns{flex:1}.groupHead{padding:15px}.sideFoot{display:none}}

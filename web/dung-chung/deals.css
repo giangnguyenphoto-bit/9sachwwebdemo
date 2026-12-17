@@ -1,0 +1,11 @@
+header nav #deals{display:inline-flex;align-items:center;gap:5px;color:#814304;background:#fff0bf;padding:8px 12px;border-radius:24px;font-weight:700;font-size:14px;white-space:nowrap}
+#deals::before{content:'%';font-size:15px;color:#8b4d00}
+dialog .offers-list{display:grid;gap:14px;margin:18px 0}
+dialog .deal-card{border-radius:16px;background:#f7f9ef;border:1px solid #d7e2cd;overflow-wrap:anywhere;padding:16px;display:grid;gap:6px}
+dialog .deal-card strong{font-size:19px;color:#075735}
+dialog .deal-card small{line-height:1.55}
+dialog .deal-line{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between;border-top:1px dashed #b1c3a6;padding-top:12px;margin-top:6px}
+dialog .deal-line b{letter-spacing:.06em}
+dialog .deal-line button{background:#075735;color:#fff;padding:10px 16px;min-height:42px;border-radius:26px;font-size:14px;font-weight:700}
+dialog .choose-deal{color:#075735;text-decoration:underline;font-weight:600;padding:6px}
+@media(max-width:600px){header nav #deals{font-size:13px;padding:7px 10px}header .bar nav{row-gap:4px;flex-wrap:wrap}}

@@ -1,0 +1,7 @@
+{
+ "$schema":"https://openapi.vercel.sh/vercel.json",
+ "framework":null,
+ "outputDirectory":"public",
+ "functions":{"api/entry.js":{"includeFiles":"web/**","maxDuration":30}},
+ "rewrites":[{"source":"/","destination":"/api/entry?route=trang-chu/index.html"},{"source":"/:file*","destination":"/api/entry?route=:file*"}]
+}
